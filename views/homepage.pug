@@ -1,0 +1,18 @@
+doctype html
+html
+    head
+        title= title
+        link(rel="stylesheet" href="/css/style.css")
+    body 
+        a(href="/update-cobj") Add to this table 
+        h1 Biscuits
+        table
+            tr
+                th Type
+                th Rating
+                th Crunchiness
+            each record in records
+                tr
+                    td= record.properties.type
+                    td= record.properties.rating
+                    td= record.properties.crunchiness

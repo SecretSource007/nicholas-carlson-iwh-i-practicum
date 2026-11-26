@@ -1,0 +1,19 @@
+doctype html
+html
+  head
+    title= title
+    link(rel='stylesheet', href='/stylesheets/style.css')
+  body
+    h1 Add a biscuit
+    form(action='/update-cobj', method='POST')
+      p
+        label Type
+        input(type='text', name='type')
+      p
+        label Rating
+        input(type='text', name='rating')
+      p
+        label Crunchiness
+        input(type='number', name='crunchiness')
+      button(type='submit') Submit
+    a(href="/") Return to Homepage
